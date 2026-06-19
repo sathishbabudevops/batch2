@@ -1,0 +1,17 @@
+# Terraform local artifacts
+**/.terraform/*
+!**/.terraform.lock.hcl
+
+# Terraform generated plan artifacts
+**/tfplan
+
+# Terraform state files can contain secrets
+**/*.tfstate
+**/*.tfstate.*
+
+# Binary files
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
